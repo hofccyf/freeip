@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇹🇷 土耳其 (Turkey) 01 (家宽) - xiaohe
+  type: vless
+  server: 104.17.148.22
+  port: 8443
+  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: tr63.msi-tech.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tr63.msi-tech.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇹🇷 土耳其 (Turkey) 01 (家宽) - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇷 土耳其 (Turkey) 01 (家宽) - xiaohe
+rules:
+- MATCH,PROXIES
