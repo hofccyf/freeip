@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
+  type: ss
+  server: 213.176.16.147
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: JPYfzQ0QUt07C0YE9bKeQrV0onZqJopl
+  udp: true
+- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   type: vless
   server: 79.182.70.232
   port: 443
@@ -22,11 +29,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
