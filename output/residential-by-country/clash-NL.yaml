@@ -19,17 +19,12 @@ proxies:
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   udp: true
 - name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
-  type: vless
-  server: 79.182.70.232
+  type: ss
+  server: a-3f5364904830.cuivert.ir
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
